@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
+import { Agentation } from 'agentation';
 import { profileData } from './data/profileData';
 import { fetchGitHubRepos, type GitHubRepo } from './utils/github';
 
@@ -106,6 +107,9 @@ export default function App() {
   const handleContactSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (formData.name && formData.email && formData.message) {
+      const subject = encodeURIComponent(`Portfolio message from ${formData.name}`);
+      const body = encodeURIComponent(`${formData.message}\n\nReply to: ${formData.email}`);
+      window.location.href = `mailto:${profileData.socials.email}?subject=${subject}&body=${body}`;
       setFormSubmitted(true);
       setFormData({ name: '', email: '', message: '' });
       setTimeout(() => setFormSubmitted(false), 5000);
@@ -201,6 +205,29 @@ export default function App() {
 
       {/* Projects Section */}
       <section id="projects">
+        <SectionReveal>
+          <motion.div className="section-header" variants={fadeUp}>
+            <p className="section-subtitle">Selected Work</p>
+            <h2 className="section-title">Featured Projects</h2>
+          </motion.div>
+        </SectionReveal>
+        <div className="projects-grid" style={{ marginBottom: '64px' }}>
+          {profileData.projects.map(project => (
+            <div key={project.name} className="glass-card">
+              <h3 className="repo-name">{project.name}</h3>
+              <p className="timeline-duration">{project.period}</p>
+              <p className="repo-desc">{project.summary}</p>
+              <div className="repo-tech-tags">
+                {project.tags.map(tag => <span key={tag} className="tech-tag">{tag}</span>)}
+              </div>
+              <div style={{ display: 'flex', gap: '16px' }}>
+                {project.repoUrl && <a href={project.repoUrl} target="_blank" rel="noreferrer" className="repo-link">Source Code</a>}
+                {project.demoUrl && <a href={project.demoUrl} target="_blank" rel="noreferrer" className="repo-link">Live Demo</a>}
+              </div>
+            </div>
+          ))}
+        </div>
+
         <SectionReveal>
           <motion.div className="section-header" variants={fadeUp}>
             <p className="section-subtitle">Portfolio</p>
@@ -374,6 +401,20 @@ export default function App() {
         </div>
       </section>
 
+      <section id="achievements">
+        <SectionReveal>
+          <motion.div className="section-header" variants={fadeUp}>
+            <p className="section-subtitle">Recognition</p>
+            <h2 className="section-title">Achievements</h2>
+          </motion.div>
+        </SectionReveal>
+        <div className="contact-container">
+          <ul className="glass-card timeline-desc" style={{ lineHeight: '2', paddingLeft: '40px' }}>
+            {profileData.achievements.map(item => <li key={item}>{item}</li>)}
+          </ul>
+        </div>
+      </section>
+
       {/* Contact Section */}
       <section id="contact">
         <SectionReveal>
@@ -440,7 +481,7 @@ export default function App() {
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                 >
-                  Thank you! Your message has been sent successfully.
+                  Your email app should open with the message ready to send.
                 </motion.div>
               )}
             </form>

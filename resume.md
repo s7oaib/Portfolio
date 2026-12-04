@@ -1,105 +1,84 @@
-SHOAIB HAROON RASHEED JAMADAR
-Bengaluru, India  |  +91 9902181650  |  s7oaibjamadar@gmail.com  |  github.com/s7oaib  |  linkedin.com/in/shoaib-jamadar77
+# SHOAIB HAROON RASHEED JAMADAR
+Bengaluru, India | +91 9902181650 | s7oaibjamadar@gmail.com | github.com/s7oaib | linkedin.com/in/shoaib-jamadar77 | portfolio-s7oaib.vercel.app
 
-PROFESSIONAL SUMMARY
+## Professional Summary
+AI & Machine Learning student and former Quantum Computing Research Intern with hands-on experience building computer vision, multi-agent AI, and full-stack systems. Skilled in Python, TypeScript, TensorFlow, PyTorch, OpenCV, and React/Node.js, with projects spanning real-time threat detection, driver drowsiness monitoring, and face-recognition attendance, plus a first-place hackathon win and a second-place finish at a national-level project expo. Google Cloud Generative AI Academy trained; seeking Machine Learning Engineer / AI Engineer / Computer Vision Engineer roles.
 
-AI & Machine Learning student and Quantum Computing Research Intern with hands-on experience building computer vision, multi-agent AI, and full-
-stack systems. Skilled in Python, TensorFlow, PyTorch, OpenCV, and React/Node.js, with proven results shipping production-style projects (real-time
-object detection at 30 FPS, federated learning pipelines) and a first-place hackathon win. Google Cloud Generative AI Academy trained; seeking
-Machine Learning Engineer / AI Engineer / Computer Vision Engineer roles.
+## Technical Skills
+Languages: Python, Java, TypeScript, JavaScript, HTML5, CSS3
 
-TECHNICAL SKILLS
+AI / Machine Learning: TensorFlow, TensorFlow.js, PyTorch, Scikit-learn, Pandas, NumPy, Random Forest, NLP, Generative AI, Federated Learning
 
-Languages: Python, Java, JavaScript, HTML5, CSS3
-AI / Machine Learning: TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, Random Forest, NLP, Generative AI, Federated Learning
-Computer Vision: OpenCV, MediaPipe, YOLOv8, YOLOv11
-Web Development: React.js, Vite, Tailwind CSS, Node.js, Express.js, Flask, FastAPI, REST APIs, JWT
-Database & Cloud: MongoDB, Mongoose, ChromaDB, Google Cloud Platform, Docker, Git, Postman
+Computer Vision: OpenCV, MediaPipe (Hands, Face Mesh), YOLOv8, YOLOv11, Face Recognition
 
-EXPERIENCE
+Web Development: React.js, Next.js, Vite, Tailwind CSS, Node.js, Express.js, Flask, FastAPI, REST APIs, WebSockets, JWT
 
-Research Intern — Quantum Computing
+Database & Cloud: MongoDB, Mongoose, Supabase, SQLite, SQLAlchemy, ChromaDB, Google Cloud Platform, Docker, Git, Postman
+
+Other: Quantum Computing (research), Cybersecurity fundamentals, Research Methodology
+
+## Experience
+
+**Research Intern â€” Quantum Computing** (Oct 2025 â€“ Oct 2026)
 M R A Gurus Private Limited, Bengaluru, India
 
-Oct 2025 – Present
+- Researched and developed Quantum Computing concepts and applications in a 1-year internship program, contributing to applied research documentation and prototypes.
+- Built AI automation pipelines and AI video generation workflows, reducing manual content-production time through automated task orchestration.
+- Developed full-stack web applications using React.js and Node.js/Express.js, delivering end-to-end features from UI to REST API.
 
-• Research and develop Quantum Computing concepts and applications as part of a 1-year internship program, contributing to applied research
+## Projects
 
-documentation and prototypes.
+**SafeVision â€” AI-Powered Real-Time Crime Detection | [GitHub](https://github.com/s7oaib/SafeVision)** (2025)
+Python, YOLOv11/YOLOv8, OpenCV, FastAPI, Streamlit, Flower, Opacus
 
-• Built AI automation pipelines and AI video generation workflows, reducing manual content-production time through automated task orchestration.
-• Developed full-stack web applications using React.js and Node.js/Express.js, delivering end-to-end features from UI to REST API.
+- Built a real-time system with fine-tuned YOLOv11 that detects violence and weapons in CCTV feeds at 30 FPS and assigns threat levels.
+- Automated evidence capture with 5-second MP4 clips and instant Telegram alerts for flagged incidents.
+- Prototyped a Streamlit WebRTC dashboard, a FastAPI alert endpoint, and a federated learning client with differential privacy (Flower, Opacus).
 
-PROJECTS
-
-SafeVision — AI-Powered Real-Time Crime Detection
-Python, YOLOv11/YOLOv8, OpenCV, FastAPI, Streamlit, Federated Learning (Flower), Opacus
-
-2025
-
-• Built a real-time crime detection system with fine-tuned YOLOv11, classifying violence and weapons from CCTV feeds at 30 FPS across three
-
-threat severity levels.
-
-• Automated evidence capture with 5-second MP4 clips and instant Telegram alerts, cutting manual review time for flagged incidents.
-•
-
-Integrated Federated Learning with Differential Privacy (Flower, Opacus) to enable distributed model training while preserving data privacy across
-nodes.
-
-Air Canvas — Gesture-Based Drawing Application
-Python, OpenCV, MediaPipe, HTML5 Canvas
-
-2025
-
-• Developed a real-time gesture-controlled canvas using MediaPipe hand tracking, enabling drawing, erasing, and navigation via webcam with no
-
-•
-
-physical input device.
-Implemented multi-brush sizing, undo/redo, auto-save, and PNG export, plus a live picture-in-picture camera feed with hand landmark overlay for
-user feedback.
-
-P.H.O.E.N.I.X — Multi-Agent AI Desktop Assistant
+**P.H.O.E.N.I.X â€” Multi-Agent AI Desktop Assistant** (2025 â€“ Ongoing)
 Python, LangGraph/AutoGen, Speech Recognition, PyQt5, FastAPI, ChromaDB, Docker
 
-2025 – Ongoing
+- Architecting a voice-activated assistant with a 4-level agent hierarchy (PHOENIX orchestrator â†’ JARVIS/FRIDAY/FALCON â†’ 9 specialist agents â†’ dynamic sub-agents).
+- Designing competitive planning via Mixture-of-Experts routing, Docker-sandboxed execution, a self-healing pipeline, and ChromaDB-backed long-term memory.
 
-• Architecting a voice-activated AI assistant with a 4-level multi-agent hierarchy (PHOENIX orchestrator ? JARVIS/FRIDAY/FALCON ? 9
+**S.T.A.R.E. â€” Driver Safety & Fleet Analytics Platform | [GitHub](https://github.com/s7oaib/Hollow)** (2026)
+TypeScript, Next.js 14, MediaPipe Face Mesh, TensorFlow.js, Supabase, Leaflet, Stripe
 
-specialist agents ? dynamic sub-agents).
+- Built in-browser drowsiness detection from facial landmarks using eye and mouth aspect ratios, with three escalating alert tiers.
+- Added map-based fleet tracking with geofencing, an offline event queue that auto-syncs to Supabase, and PDF compliance logs.
 
-• Designing competitive planning via Mixture-of-Experts routing, Docker-sandboxed execution, a self-healing pipeline, and ChromaDB-backed
+**InFrame â€” AI Classroom Attendance System** (2026)
+React 19, Vite, FastAPI, SQLAlchemy, SQLite, WebSockets, JWT
 
-long-term memory.
+- Built a face-recognition attendance platform with live camera feeds over WebSockets, webcam enrollment, and embedding-based matching.
+- Delivered role-based access (admin, instructor, student), student and instructor dashboards, analytics, and exportable reports.
 
-EDUCATION
+**Air Canvas â€” Gesture-Based Drawing Application | [GitHub](https://github.com/s7oaib/Air-Canvas) Â· [Live Demo](https://air-canvas-inky.vercel.app)** (2025)
+TypeScript, React, Vite, MediaPipe Hands, HTML5 Canvas, Zustand
 
-B.E. — Artificial Intelligence & Machine Learning, HKBK College of Engineering, Bengaluru
-Pre-University (Science: PCMB), Excellent PU College, Vijayapura — Karnataka State Board
-SSLC (10th Grade), Daffodils English Medium School, Vijayapura — CBSE
+- Developed a browser app that draws, erases, and clears via webcam hand gestures, using custom Kalman filtering to reduce jitter.
+- Implemented brush controls, undo/redo, auto-save, PNG export, a hand-landmark camera overlay, and mouse/touch fallback.
 
-2023 – 2027
-2021 – 2023
-2019 – 2021
+## Education
 
-ACHIEVEMENTS & HACKATHONS
+**B.E. â€” Artificial Intelligence & Machine Learning, HKBK College of Engineering, Bengaluru** (2023 â€“ 2027)
 
-• 1st Place — Nexora Hackathon, HKBK College of Engineering (Dept. of AIML): won first prize among competing teams with an AI-driven
+**Pre-University (Science: PCMB), Excellent PU College, Vijayapura â€” Karnataka State Board** (2021 â€“ 2023)
 
-solution; led end-to-end development and presentation.
+**SSLC (10th Grade), Daffodils English Medium School, Vijayapura â€” CBSE** (2019 â€“ 2021)
 
-CERTIFICATIONS & TRAINING
+## Achievements & Hackathons
 
-IEEE Quantum Computing Lecture Series
+- 1st Place â€” Nexora Hackathon, HKBK College of Engineering (Dept. of AIML), Apr 2026: won first prize with an AI-driven solution; led end-to-end development and presentation.
+- 2nd Place â€” TechKubik 2026, National Level Project Expo, HKBK College of Engineering, Nov 2026: presented P.H.O.E.N.I.X (Personal Hierarchical Orchestrated Engine) for the Dept. of AIML.
+- Student Intern, Consultancy Project, HKBK: received Certificate and Memento of Appreciation for contribution to real-world industry work.
+- AI Ambassador, HKBK: conducted training on AI tools; received Certificate of Appreciation.
 
-• Google Cloud Generative AI Academy
-•
-• Cybersecurity 3.0 — Fortinet
-•
-• AI for Beginners — HP Life
-• MongoDB 4.0 Developer's Guide — Infosys
+## Certifications & Training
 
-Introduction to Data Science — Infosys
-
-
+- Google Cloud Generative AI Academy; AI for Beginners â€” HP LIFE (2025)
+- IEEE Quantum Computing Lecture Series â€” IEEE Bangalore Section / HKBK (Sep 2025)
+- Research Ignite 2026: National Research Conclave on Research Methodology, Scholarly Writing & Proposal Development â€” HKBK R&D Cell / IEEE (Jul 2026)
+- Cyber Security Essentials and Practices, 5-Day Value Added Course â€” HKBK / DEFSEC (Aprâ€“May 2026)
+- Cybersecurity 3.0 â€” Fortinet Training Institute: Technical Introduction to Cybersecurity; Getting Started in Cybersecurity (FCF) (2025â€“2026)
+- Infosys Springboard: Introduction to Data Science (2024); MongoDB 4.0 Developer's Guide (2025)
